@@ -4,7 +4,7 @@ Contributions, bug reports, and feature suggestions are welcome.
 
 ## Development Setup
 
-1. Install the [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0) on Windows 10 or Windows 11.
+1. Install the [.NET 10 SDK (LTS)](https://dotnet.microsoft.com/download/dotnet/10.0) on Windows 10 or Windows 11.
 2. Install [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org/) and ensure both are available on your `PATH`.
 3. Clone the repository and run the app:
 

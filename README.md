@@ -45,7 +45,7 @@ winget install Gyan.FFmpeg
 #### Prerequisites
 
 - Windows 10 or Windows 11 (x64)
-- [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
+- [.NET 10 SDK (LTS)](https://dotnet.microsoft.com/download/dotnet/10.0)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org/) installed and available on `PATH` (or placed next to the executable)
 
 #### Steps
@@ -66,7 +66,7 @@ dotnet run --project .\Runnel\Runnel.csproj
 3. Build a Release binary (or a standalone single-file `.exe`):
 
 ```powershell
-# Lightweight build (~250 KB, uses installed .NET 9 Desktop Runtime)
+# Lightweight build (~250 KB, uses installed .NET 10 Desktop Runtime)
 .\publish.ps1
 
 # Standalone single-file executable (includes .NET runtime)
@@ -77,7 +77,7 @@ dotnet run --project .\Runnel\Runnel.csproj
 
 ## Features and How It Works
 
-Runnel is built with **C# (.NET 9)** and native hardware-accelerated **WPF**, with zero third-party NuGet dependencies.
+Runnel is built with **C# (.NET 10 LTS)** and native hardware-accelerated **WPF**, with zero third-party NuGet dependencies.
 
 - **Broad Site Support:** Accepts links from YouTube (standard videos, Shorts, YouTube Music), Instagram (Reels, posts, carousels), TikTok, X, Reddit, Vimeo, Twitch, Facebook, SoundCloud, and 1,800+ other sites supported by `yt-dlp`.
 - **Exact Quality and Multi-Format Output:**
