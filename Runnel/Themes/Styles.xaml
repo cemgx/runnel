@@ -1,7 +1,8 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
-    <!-- Optical Typography Hierarchy (Windows 11 Segoe UI Variable) -->
+    <!-- Optical Typography Hierarchy (Windows 11 Segoe UI Variable + Embedded Montserrat Brand Font) -->
+    <FontFamily x:Key="AppBrandFont">pack://application:,,,/Runnel;component/Assets/Fonts/#Montserrat</FontFamily>
     <FontFamily x:Key="AppDisplayFont">Segoe UI Variable Display, Segoe UI, Arial</FontFamily>
     <FontFamily x:Key="AppFont">Segoe UI Variable Text, Segoe UI, Arial</FontFamily>
     <FontFamily x:Key="AppSmallFont">Segoe UI Variable Small, Segoe UI, Arial</FontFamily>

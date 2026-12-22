@@ -1,4 +1,12 @@
-# Runnel
+<p align="left">
+  <img src="docs/icon.png" alt="Runnel icon" width="44" height="44" align="absmiddle" />
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/wordmark-light.svg" />
+    <img src="docs/wordmark-light.svg" alt="Runnel" height="28" align="absmiddle" />
+  </picture>
+</p>
 
 Runnel is a fast, minimal Windows desktop application for previewing and downloading video and audio from YouTube, Instagram, TikTok, X, Reddit, and over 1,800 other websites. Everything runs locally on your machine with no ads, accounts, or browser extensions.
 
@@ -81,4 +89,4 @@ Runnel is built with **C# (.NET 9)** and native hardware-accelerated **WPF**, wi
 
 ## License and Contributing
 
-Runnel is open-source software licensed under the [MIT License](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) for development notes and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
+Runnel is open-source software licensed under the [MIT License](LICENSE). The embedded **Montserrat** typeface is licensed under the SIL Open Font License 1.1. See [CONTRIBUTING.md](CONTRIBUTING.md) for development notes and [SECURITY.md](SECURITY.md) for reporting vulnerabilities.

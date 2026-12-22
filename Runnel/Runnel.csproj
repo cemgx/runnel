@@ -12,7 +12,15 @@
     <Authors>Cem</Authors>
     <Product>Runnel</Product>
     <Description>Fast, minimal desktop media downloader for Windows</Description>
+    <ApplicationIcon>Assets\Runnel.ico</ApplicationIcon>
     <PublishReadyToRun>true</PublishReadyToRun>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Runnel.ico" />
+    <Resource Include="Assets\Runnel.png" />
+    <Resource Include="Assets\Fonts\Montserrat-SemiBold.ttf" />
+    <Resource Include="Assets\Fonts\Montserrat-Bold.ttf" />
+  </ItemGroup>
 
 </Project>
